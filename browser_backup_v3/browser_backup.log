@@ -1,0 +1,29 @@
+2026-04-01 13:48:43  DEBUG     [brave] Phase: Template paths
+2026-04-01 13:48:43  DEBUG     [brave] Phase: XDG environment
+2026-04-01 13:48:43  DEBUG     [brave] Phase: Snap enumeration
+2026-04-01 13:48:43  DEBUG     [brave] Phase: Flatpak enumeration
+2026-04-01 13:48:43  DEBUG     [brave] Phase: /proc inspection
+2026-04-01 13:48:43  DEBUG     [brave] Phase: AppImage search
+2026-04-01 13:48:43  DEBUG     [brave] Phase: Filesystem find
+2026-04-01 13:48:44  INFO      [brave] Deep scan complete in 0.3s — 0 root(s) found
+2026-04-01 13:48:44  WARNING   [brave] No data found.
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: Template paths
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: XDG environment
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: Snap enumeration
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: Flatpak enumeration
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: /proc inspection
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: AppImage search
+2026-04-01 13:49:38  DEBUG     [firefox] Phase: Filesystem find
+2026-04-01 13:49:38  INFO      [firefox] Deep scan complete in 0.0s — 0 root(s) found
+2026-04-01 13:49:38  WARNING   [firefox] No data found.
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: Template paths
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: XDG environment
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: Snap enumeration
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: Flatpak enumeration
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: /proc inspection
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: AppImage search
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: Filesystem find
+2026-04-01 13:49:50  DEBUG     [firefox] Phase: Full HOME traversal
+2026-04-01 13:49:50  INFO      [firefox] Starting full HOME traversal (this may take minutes)…
+2026-04-01 13:49:50  INFO      [firefox] Deep scan complete in 0.0s — 0 root(s) found
+2026-04-01 13:49:50  WARNING   [firefox] No data found.
