@@ -1,0 +1,7 @@
+```
+# Logs
+*.log
+
+# Browser backup specific
+browser_backup_v3/
+```

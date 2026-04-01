@@ -27,3 +27,135 @@
 2026-04-01 13:49:50  INFO      [firefox] Starting full HOME traversal (this may take minutes)…
 2026-04-01 13:49:50  INFO      [firefox] Deep scan complete in 0.0s — 0 root(s) found
 2026-04-01 13:49:50  WARNING   [firefox] No data found.
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: Template paths
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: XDG environment
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: Snap enumeration
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: Flatpak enumeration
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: /proc inspection
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: AppImage search
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: Filesystem find
+2026-04-01 14:05:41  DEBUG     [chrome] Phase: Full HOME traversal
+2026-04-01 14:05:41  INFO      [chrome] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:41  INFO      [chrome] Deep scan complete in 0.3s — 0 root(s) found
+2026-04-01 14:05:41  WARNING   [chrome] No data found.
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: Template paths
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: XDG environment
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: Snap enumeration
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: Flatpak enumeration
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: /proc inspection
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: AppImage search
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: Filesystem find
+2026-04-01 14:05:41  DEBUG     [chromium] Phase: Full HOME traversal
+2026-04-01 14:05:41  INFO      [chromium] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:41  INFO      [chromium] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:41  WARNING   [chromium] No data found.
+2026-04-01 14:05:41  DEBUG     [edge] Phase: Template paths
+2026-04-01 14:05:41  DEBUG     [edge] Phase: XDG environment
+2026-04-01 14:05:41  DEBUG     [edge] Phase: Snap enumeration
+2026-04-01 14:05:41  DEBUG     [edge] Phase: Flatpak enumeration
+2026-04-01 14:05:41  DEBUG     [edge] Phase: /proc inspection
+2026-04-01 14:05:41  DEBUG     [edge] Phase: AppImage search
+2026-04-01 14:05:41  DEBUG     [edge] Phase: Filesystem find
+2026-04-01 14:05:41  DEBUG     [edge] Phase: Full HOME traversal
+2026-04-01 14:05:41  INFO      [edge] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:41  INFO      [edge] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:41  WARNING   [edge] No data found.
+2026-04-01 14:05:41  DEBUG     [brave] Phase: Template paths
+2026-04-01 14:05:41  DEBUG     [brave] Phase: XDG environment
+2026-04-01 14:05:41  DEBUG     [brave] Phase: Snap enumeration
+2026-04-01 14:05:41  DEBUG     [brave] Phase: Flatpak enumeration
+2026-04-01 14:05:41  DEBUG     [brave] Phase: /proc inspection
+2026-04-01 14:05:41  DEBUG     [brave] Phase: AppImage search
+2026-04-01 14:05:41  DEBUG     [brave] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [brave] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [brave] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [brave] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [brave] No data found.
+2026-04-01 14:05:42  DEBUG     [opera] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [opera] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [opera] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [opera] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [opera] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [opera] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [opera] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [opera] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [opera] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [opera] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [opera] No data found.
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [operagx] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [operagx] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [operagx] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [operagx] No data found.
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [vivaldi] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [vivaldi] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [vivaldi] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [vivaldi] No data found.
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [firefox] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [firefox] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [firefox] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [firefox] No data found.
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [librewolf] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [librewolf] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [librewolf] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [librewolf] No data found.
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [waterfox] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [waterfox] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [waterfox] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [waterfox] No data found.
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [torbrowser] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [torbrowser] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [torbrowser] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [torbrowser] No data found.
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: Template paths
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: XDG environment
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: Snap enumeration
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: Flatpak enumeration
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: /proc inspection
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: AppImage search
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: Filesystem find
+2026-04-01 14:05:42  DEBUG     [floorp] Phase: Full HOME traversal
+2026-04-01 14:05:42  INFO      [floorp] Starting full HOME traversal (this may take minutes)…
+2026-04-01 14:05:42  INFO      [floorp] Deep scan complete in 0.1s — 0 root(s) found
+2026-04-01 14:05:42  WARNING   [floorp] No data found.
